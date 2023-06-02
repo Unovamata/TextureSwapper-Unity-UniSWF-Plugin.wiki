@@ -11,45 +11,45 @@
 ## Eye Partially Open Right
 
 # Feet
-##Foot Left
-##Foot Right
+## Foot Left
+## Foot Right
 
-#Forearm
-##Forearm Left
-##Forearm Right
+# Forearm
+## Forearm Left
+## Forearm Right
 
-#Hands
-##Hand Left
-##Hand Right
+# Hands
+## Hand Left
+## Hand Right
 
-#Head
-##Head Center
-##Head Left
-##Head Right
-##Head Patch Left
-##Head Patch Right
+# Head
+## Head Center
+## Head Left
+## Head Right
+## Head Patch Left
+## Head Patch Right
 
-#Knees
-##Knee Left
-##Knee Right
+# Knees
+## Knee Left
+## Knee Right
 
-#Mouth
-##Mouth Closed
-##Mouth Open
+# Mouth
+## Mouth Closed
+## Mouth Open
 
-#Extras
-##Muzzle
-##Nose
-##Shadow
-##Torso
+# Extras
+## Muzzle
+## Nose
+## Shadow
+## Torso
 
-#Shoulders
-##Shoulder Left
-##Shoulder Right
+# Shoulders
+## Shoulder Left
+## Shoulder Right
 
-#Thighs
-##Thigh Left
-##Thigh Right
+# Thighs
+## Thigh Left
+## Thigh Right
 
 
 
