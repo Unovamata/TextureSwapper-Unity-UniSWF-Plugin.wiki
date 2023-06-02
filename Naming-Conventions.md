@@ -34,26 +34,19 @@
 ## Knee Right
 
 # Mouth
-## Mouth Closed
-## Mouth Open
+###  Mouth Closed
+###  Mouth Open
 
 # Extras
-## Muzzle
-## Nose
-## Shadow
-## Torso
+###  Muzzle
+###  Nose
+###  Shadow
+###  Torso
 
 # Shoulders
-## Shoulder Left
-## Shoulder Right
+###  Shoulder Left
+###  Shoulder Right
 
 # Thighs
-## Thigh Left
-## Thigh Right
-
-
-
-
-
-
-
+###  Thigh Left
+###  Thigh Right
