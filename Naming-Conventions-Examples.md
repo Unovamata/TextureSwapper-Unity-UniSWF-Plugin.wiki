@@ -64,7 +64,7 @@
 ###  Tuft
 ![Ear](https://github.com/Unovamata/Unity-UniSWF-Texture-Colorizer/blob/4b4855df21140bcc86fdd0b7d6b6786e9bcc2210/Wiki/Muzzle.png)
 ###  Muzzle
-![Ear](https://github.com/Unovamata/Unity-UniSWF-Texture-Colorizer/blob/4b4855df21140bcc86fdd0b7d6b6786e9bcc2210/Wiki/Muzzle.png)
+![Ear](https://github.com/Unovamata/Unity-UniSWF-Texture-Colorizer/blob/39ce012915651ed8d57eabd3fc9c52ac8744f539/Wiki/Muzzle.png)
 ###  Nose
 ![Ear](https://github.com/Unovamata/Unity-UniSWF-Texture-Colorizer/blob/4b4855df21140bcc86fdd0b7d6b6786e9bcc2210/Wiki/Nose.png)
 ###  Shadow
