@@ -64,9 +64,9 @@
 ###  Tuft
 ![Tuft](https://github.com/Unovamata/Unity-UniSWF-Texture-Colorizer/blob/4b4855df21140bcc86fdd0b7d6b6786e9bcc2210/Wiki/Muzzle.png)
 ###  Muzzle
-![Muzzle](https://github.com/Unovamata/Unity-UniSWF-Texture-Colorizer/blob/39ce012915651ed8d57eabd3fc9c52ac8744f539/Wiki/Muzzle.png)
+![Muzzle](https://github.com/Unovamata/Unity-UniSWF-Texture-Colorizer/blob/5adba2f410be6b05a654c3877be4b4901cfacc92/Wiki/Muzzle.png)
 ###  Nose
-![Nose](https://github.com/Unovamata/Unity-UniSWF-Texture-Colorizer/blob/4b4855df21140bcc86fdd0b7d6b6786e9bcc2210/Wiki/Nose.png)
+![Nose](https://github.com/Unovamata/Unity-UniSWF-Texture-Colorizer/blob/5adba2f410be6b05a654c3877be4b4901cfacc92/Wiki/Nose.png)
 ###  Shadow
 ![Shadow](https://github.com/Unovamata/Unity-UniSWF-Texture-Colorizer/blob/4b4855df21140bcc86fdd0b7d6b6786e9bcc2210/Wiki/Shadow.png)
 ###  Torso
