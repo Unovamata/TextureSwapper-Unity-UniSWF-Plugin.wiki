@@ -6,9 +6,9 @@
 
 # Eyes
 ## Eye Closed Left
-![Eye](https://github.com/Unovamata/Unity-UniSWF-Texture-Colorizer/blob/4b4855df21140bcc86fdd0b7d6b6786e9bcc2210/Wiki/Eye%20Open%20Left.png)
+![Eye](https://github.com/Unovamata/Unity-Texture-Manager-and-Colorizer/blob/a8633c8c1685d995a7167395efbb08cd03114eb0/Wiki/Eye%20Closed%20Left.png)
 ## Eye Closed Right
-![Eye](https://github.com/Unovamata/Unity-UniSWF-Texture-Colorizer/blob/4b4855df21140bcc86fdd0b7d6b6786e9bcc2210/Wiki/Eye%20Open%20Right.png)
+![Eye](https://github.com/Unovamata/Unity-Texture-Manager-and-Colorizer/blob/a8633c8c1685d995a7167395efbb08cd03114eb0/Wiki/Eye%20Closed%20Right.png)
 ## Eye Open Left
 ![Eye](https://github.com/Unovamata/Unity-UniSWF-Texture-Colorizer/blob/4b4855df21140bcc86fdd0b7d6b6786e9bcc2210/Wiki/Eye%20Open%20Left.png)
 ## Eye Open Right
