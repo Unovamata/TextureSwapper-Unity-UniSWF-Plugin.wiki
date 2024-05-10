@@ -12,6 +12,11 @@ At first, the tool may look difficult to grasp, but once you have the basics dow
 
 Please consider starring the project on its official GitHub page. Your support would greatly benefit the project's continued development, and your star would be a small token of appreciation.
 
+<br>
+<div align="center">
+  <a href="https://www.buymeacoffee.com/Unovamata" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/yellow_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a>
+</div>
+
 # Table of Contents
 
 ## Initial Setup
