@@ -42,4 +42,4 @@ Please consider starring the project on its official GitHub page. Your support w
 
 ## Extra Information
 
-[EX. Naming Conventions Examples](https://github.com/Unovamata/TextureSwapper-Unity-UniSWF-Plugin/wiki/EX.-Naming-Conventions-Examples)
+* [EX. Naming Conventions Examples](https://github.com/Unovamata/TextureSwapper-Unity-UniSWF-Plugin/wiki/EX.-Naming-Conventions-Examples)
