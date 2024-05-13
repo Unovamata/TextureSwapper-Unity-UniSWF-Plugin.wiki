@@ -1,3 +1,43 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Unovamata/TextureSwapper-Unity-UniSWF-Plugin/main/Wiki/Wiki%20Logos/11%20Naming%20Conventions%20Examples.png" />
+</p>
+
+# Table of Contents
+
+* [Ears](#Ears)
+    * [Ear Left](#Ear-Left)
+    * [Ear Right](#Ear-Right)
+* [Eyes](#Eyes)
+    * [Eye Closed Left](#Eye-Closed-Left)
+    * [Eye Closed Right](#Eye-Closed-Right)
+    * [Eye Open Left](#Eye-Open-Left)
+    * [Eye Open Right](#Eye-Open-Right)
+    * [Eye Partially Open Left](#Eye-Partially-Open-Left)
+    * [Eye Partially Open Left](#Eye-Partially-Open-Right)
+* [Feet](#Feet)
+    * [Foot Left](#Foot-Left)
+    * [Foot Right](#Foot-Right)
+* [Forearm](#Forearm)
+    * [Forearm Left](#Forearm-Left)
+    * [Forearm Right](#Forearm-Right)
+* [Hands](#Hands)
+    * [Hand Left](#Hand-Left)
+    * [Hand Right](#Hand-Right)
+* [Head](#Head)
+    * [Head Center](#Head-Center)
+    * [Head Left](#Head-Left)
+    * [Head Right](#Head-Right)
+    * [Head Patch Left](#Head-Patch-Left)
+    * [Head Patch Right](#Head-Patch-Right)
+* [Ears](#Ears)
+* [Ears](#Ears)
+* [Ears](#Ears)
+* [Ears](#Ears)
+* [Ears](#Ears)
+* [Ears](#Ears)
+* [Ears](#Ears)
+* [Ears](#Ears)
+
 # Ears
 ## Ear Left
 ![Ear](https://github.com/Unovamata/Unity-UniSWF-Texture-Colorizer/blob/4b4855df21140bcc86fdd0b7d6b6786e9bcc2210/Wiki/Ear%20Left.png)
