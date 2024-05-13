@@ -39,6 +39,7 @@ Please consider starring the project on its official GitHub page. Your support w
 * [07. TextureManager](https://github.com/Unovamata/TextureSwapper-Unity-UniSWF-Plugin/wiki/07.-TextureManager)
 * [08. MaterialStoreSO](https://github.com/Unovamata/TextureSwapper-Unity-UniSWF-Plugin/wiki/08.-MaterialStoreSO)
 * [09. CustomMovieClipBehaviour](https://github.com/Unovamata/TextureSwapper-Unity-UniSWF-Plugin/wiki/09.-CustomMovieClipBehaviour)
+* [10. GUI Interaction](https://github.com/Unovamata/TextureSwapper-Unity-UniSWF-Plugin/wiki/10.-GUI-Interaction)
 
 ## Extra Information
 
