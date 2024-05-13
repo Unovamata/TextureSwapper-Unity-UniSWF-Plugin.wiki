@@ -17,7 +17,7 @@
 * [Feet](#Feet)
     * [Foot Left](#Foot-Left)
     * [Foot Right](#Foot-Right)
-* [Forearm](#Forearm)
+* [Forearms](#Forearms)
     * [Forearm Left](#Forearm-Left)
     * [Forearm Right](#Forearm-Right)
 * [Hands](#Hands)
@@ -64,7 +64,7 @@
 ## Foot Right
 ![Foot](https://github.com/Unovamata/Unity-UniSWF-Texture-Colorizer/blob/4b4855df21140bcc86fdd0b7d6b6786e9bcc2210/Wiki/Feet%20Right.png)
 
-# Forearm
+# Forearms
 ## Forearm Left
 ![Forearm](https://github.com/Unovamata/Unity-UniSWF-Texture-Colorizer/blob/4b4855df21140bcc86fdd0b7d6b6786e9bcc2210/Wiki/Forearm%20Left.png)
 ## Forearm Right
